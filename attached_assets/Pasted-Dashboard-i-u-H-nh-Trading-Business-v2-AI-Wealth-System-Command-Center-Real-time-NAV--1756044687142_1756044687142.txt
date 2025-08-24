@@ -1,0 +1,108 @@
+Dashboard Điều Hành Trading & Business — v2 (AI Wealth System)
+🧭 Command Center (Real-time)
+
+NAV & P&L T-day / MTD / YTD, heatmap theo tài sản/chiến lược, max DD hiện hành.
+
+VaR/CVaR 95%/99% theo bucket (VN30F1, equities, cash).
+
+System Health: uptime mô hình, latency, error rate, hàng đợi lệnh.
+
+📊 Portfolio & Attribution
+
+So sánh với VN30 và custom benchmark; rolling Sharpe/Sortino.
+
+Vị thế hiện tại (VN30F1, VIC, VCB, TCB…) với risk còn lại, exposure theo sector/factor, beta VN30.
+
+P&L attribution theo tài sản/chiến lược/yếu tố (trend, mean-rev, carry/basis).
+
+Lịch sử giao dịch: per-trade P&L, MAE/MFE, win rate, expectancy.
+
+⚠️ Risk, Limits & Guardrails (Policy-as-Code + HITL)
+
+VaR/CVaR/ES đa mức tin cậy; Kelly fraction gợi ý sizing.
+
+Risk per trade, volatility targeting, circuit breaker theo intraday DD/vol spike.
+
+Pre-trade checks (size, leverage, margin, exposure) + HITL cho lệnh vượt ngưỡng.
+
+Alert qua Telegram/Zalo/App Push; kill-switch một chạm.
+
+⚡ Execution & TCA
+
+Implementation shortfall, realized spread, slippage vs. quote/mid.
+
+Fill quality theo broker/venue, order heatmap, partial fill ratio.
+
+Smart routing rule-based, auto SL/TP/trailing; nhật ký để audit.
+
+💧 Liquidity, Funding & Costs
+
+Order book depth (proxy), price impact, basis & roll cost (F1→F2).
+
+Phí, thuế, margin utilization; borrowing/funding (nếu có), tổng all-in cost.
+
+🧭 Regime & Events
+
+Regime detection (trend/sideways/volatile) → tự điều chỉnh tham số.
+
+Event calendar: earnings, macro, lịch sàn; rule candidate: ngày sự kiện quốc gia → theo dõi long-bias (đã nhắc trong nguyên tắc vận hành).
+
+Backtest hiệu ứng sự kiện & tác động đến VaR/position.
+
+🤖 Strategy Ops (AI Multi-Strategy)
+
+LSTM, RL-Agent, Anomaly, Mean-Reversion: equity curve, CAGR, Sharpe, max DD.
+
+Champion–Challenger, shadow/live deploy, A/B trên capital nhỏ.
+
+Drift & data shift monitor; model registry (staging → prod) + model cards.
+
+Explainability lite: feature importance, anomaly score, tín hiệu dẫn lệnh.
+
+🧪 Backtest, Stress & What-if
+
+Walk-forward, Monte Carlo re-sampling; scenario library (gap −5%, vol spike…).
+
+What-if: Kelly/SL-TP/rebalance rule → tác động tức thì lên rủi ro & P&L.
+
+🗄️ Data, Quality & Lineage
+
+Freshness SLAs, missing/outlier checks, schema contracts.
+
+Lineage từ nguồn → chiến lược → lệnh; time-travel cho tái lập.
+
+📜 Compliance, Audit & Evidence
+
+Role-based access (RBAC), SSO/MFA; log thay đổi & phê duyệt.
+
+Decision log + evidence bundles (screenshot, params, market context) phục vụ đối soát.
+
+🧩 Automation (Royal Legend JSC)
+
+12+ workflow sales/CRM/XNK: tỉ lệ thành công, thời gian tiết kiệm, ROI.
+
+Hiệu suất AI model (accuracy, latency); tự handover sang người phụ trách khi lỗi/timeout.
+
+👥 Collaboration
+
+Giao việc, bình luận trên giao dịch/chiến lược; post-mortem template cho sự cố.
+
+📱 Mobile-first UX
+
+Quick Trade, widget watchlist, push alerts, Face/Touch ID.
+
+Offline cache đọc báo cáo, retry lệnh khi mạng ổn định.
+
+🎯 KPIs & OKRs (theo dõi thẳng trên dashboard)
+
+CAGR, Sharpe, Sortino, max DD, hit rate, expectancy, PF.
+
+TCA: implementation shortfall, slippage, fill-to-cancel ratio.
+
+Risk: VaR/CVaR, intraday DD, breach count; Ops: latency, uptime.
+
+Automation ROI: thời gian tiết kiệm, chi phí tránh được, lead→deal.
+
+🧭 Điều hướng
+
+Menu trái theo module + Quick Actions (⌘K) cho tác vụ thường dùng; dark mode, filter theo ngày/tài sản/chiến lược.
