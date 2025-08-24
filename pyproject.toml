@@ -9,5 +9,6 @@ dependencies = [
     "plotly>=6.3.0",
     "scipy>=1.16.1",
     "streamlit>=1.48.1",
+    "trafilatura>=2.0.0",
     "yfinance>=0.2.65",
 ]
